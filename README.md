@@ -1,6 +1,6 @@
 # Crabalidator
 
-[![Build](https://github.com/mape1402/crabalidator/actions/workflows/CI.yml/badge.svg)](https://github.com/mape1402/crabalidator/actions/workflows/CI.yml)
+[![Build](https://github.com/mape1402/crabalidator/actions/workflows/library-verification.yml/badge.svg)](https://github.com/mape1402/crabalidator/actions/workflows/library-verification.yml)
 [![NuGet](https://img.shields.io/nuget/v/Crabalidator.svg)](https://www.nuget.org/packages/Crabalidator)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
