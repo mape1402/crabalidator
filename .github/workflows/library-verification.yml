@@ -44,6 +44,7 @@ jobs:
         run: |
           mkdir -p artifacts/security
           dotnet list Crabalidator.sln package --vulnerable --include-transitive --format json --no-restore > artifacts/security/audit.json
+          dotnet list Crabalidator.sln package --include-transitive --format json --no-restore > artifacts/security/inventory.json
       - name: Run solution tests and collect coverage
         run: bash eng/verify.sh test
       - name: Retain verification reports
